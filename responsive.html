@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            box-sizing: border-box;
+
+        }
+        body{
+            margin: 0;
+            font-family: Arial;
+
+        }
+        header{
+            background-color: blueviolet;
+            width: 100%;
+            color: white;
+            text-align: center;
+            padding: 10px;
+        }
+        nav{
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            background-color: rgb(12, 6, 12);
+            padding: 10px;
+            width: 100%;
+
+        }
+        nav a{
+            color: white;
+            text-decoration: none;
+            padding: 5px 10px;
+        }
+        .container{
+            display: grid;
+            grid-template-columns: 1fr;
+            gap: 20px;
+            width: 100%;
+            padding: 20px;
+        }
+        .card{
+            width: 100%;
+            background-color:rgb(14, 114, 196);
+            text-align: center;
+            padding: 20px;
+            border-radius: 20px;
+        }
+        .card-img{
+            padding: 20px;
+            box-shadow: 3px 3px 7px gray; 
+            border-width: 100%;
+        }
+        footer{
+            width: 100%;
+            background-color: black;
+            text-align: center;
+            color: white;
+            padding: 30px;
+        }
+        @media(min-width:600px){
+            .container{
+                grid-template-columns: 1fr 1fr;
+            }
+        }
+        @media(min-width:600px){
+            .container{
+                grid-template-columns: 1fr 1fr 1fr;
+            }
+            header{
+                background-color: chocolate;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Welcome To Responsive Web Design</h1>
+        <p>The Responsive Wb Design Will Open Mobile(📱),Tab(💻) ,pc(💻)</p>
+    </header>
+    <nav>
+        <a href="">Home</a>
+          <a href="">about</a>
+            <a href="">service</a>
+    </nav>
+    <main>
+        <div class="container">
+            <div class="card">
+                <img src="data:image/jpeg;base64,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">
+                <h3>Dog</h3>
+                <p>dogs are Loyality</p>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW-1oUUj9wqmRY7SDvsPc7cfs_GO1VkY0OoVWsMU_ZiQ&s=10">
+                <h3>Mountain</h3>
+                <p>These Place IS Beautiful</p>
+            </div>
+            <div class="card">
+                <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8jgyQu5vDQPKNUCxHAGuA9WflxjNXBJrQBBn7IJgnaA&s=10">
+                <h3>car</h3>
+                <h3>These are is High speed compair to others </h3>
+            </div>
+        </div>
+
+    </main>
+    <footer>
+        <p>@copy right reserved for kle balagavi</p>
+    </footer>
+</body>
+</html>
